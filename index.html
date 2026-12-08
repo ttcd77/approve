@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Review approval request</title>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <section id="review">
+      <h1>Review approval request</h1>
+      <p>SHA-256 <code id="digest"></code></p>
+      <h2 id="headline" hidden></h2>
+      <dl id="fields"></dl>
+      <button id="sign" type="button" disabled>Approve with passkey</button>
+      <label for="assertion">Assertion to copy</label>
+      <textarea id="assertion" rows="6" cols="40" readonly></textarea>
+    </section>
+    <section id="enrol" hidden>
+      <h1>Enrol approval passkey</h1>
+      <button id="create" type="button" disabled>Create passkey</button>
+      <button id="test" type="button" disabled>Get test assertion</button>
+      <p><label for="credential-id">Credential ID</label>
+        <textarea id="credential-id" rows="2" cols="40" readonly></textarea></p>
+      <p><label for="cose-key">COSE public key</label>
+        <textarea id="cose-key" rows="3" cols="40" readonly></textarea></p>
+      <p>Fingerprint <code id="fingerprint"></code></p>
+      <p><label for="test-assertion">Test assertion to copy</label>
+        <textarea id="test-assertion" rows="6" cols="40" readonly></textarea></p>
+    </section>
+    <p id="status" role="status"></p>
+  </main>
+</body>
+</html>
